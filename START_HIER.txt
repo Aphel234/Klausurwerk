@@ -1,0 +1,10 @@
+KlausurWerk 2.3 – lokale Version
+
+1. Öffne index.html per Doppelklick in einem aktuellen Browser.
+2. Die Daten werden ausschließlich lokal im Browser gespeichert.
+3. Erstelle regelmäßig eine JSON-Gesamtsicherung in „Hinweise“.
+4. Für Druck/PDF muss der Browser Pop-up-Fenster für die Datei zulassen.
+
+Neu: echte BE-Dropdowns, reine BE-Zwischenwerte, Teilnahmestatus,
+individuelle Übergabedaten, Empfangsbestätigungen und alphabetisches
+Sammel-Übergabeprotokoll im A4-Hochformat.
