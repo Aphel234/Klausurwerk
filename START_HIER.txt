@@ -1,10 +1,16 @@
-KlausurWerk 2.3 – lokale Version
+KlausurWerk 2.8.56 – lokale Version
 
-1. Öffne index.html per Doppelklick in einem aktuellen Browser.
-2. Die Daten werden ausschließlich lokal im Browser gespeichert.
-3. Erstelle regelmäßig eine JSON-Gesamtsicherung in „Hinweise“.
-4. Für Druck/PDF muss der Browser Pop-up-Fenster für die Datei zulassen.
+1. Lade index.html herunter und öffne die Datei in einem aktuellen Browser.
+2. Die Klausur- und Bewertungsdaten werden lokal im Browser gespeichert.
+3. Erstelle vor einem Versionswechsel und regelmäßig eine JSON-Gesamtsicherung.
+4. Für Druck/PDF muss der Browser Pop-up-Fenster für die Anwendung zulassen.
 
-Neu: echte BE-Dropdowns, reine BE-Zwischenwerte, Teilnahmestatus,
-individuelle Übergabedaten, Empfangsbestätigungen und alphabetisches
-Sammel-Übergabeprotokoll im A4-Hochformat.
+Neu in 2.8.56:
+Für Klasse 10/EF kann unter Aufbau & Gewichtung die Ergebnisausgabe
+zwischen Schulnoten (Standard) und Notenpunkten gewählt werden.
+Die Auswahl gilt für Ergebnisanzeige, Durchschnitt, Korrekturbögen
+und Ergebnisexporte. Die interne Bewertungsberechnung bleibt gleich.
+
+Außerdem enthalten: optionaler Kursdurchschnitt auf Korrekturbögen,
+lokal hochladbare Unterschrift mit zuschaltbarem Druck, kompakte
+Korrekturtabelle, Abitur-Ausgabe und IQB-Operatoren ab Abitur 2027.
